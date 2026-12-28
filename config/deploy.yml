@@ -23,7 +23,6 @@ volumes:
 builder:
   arch:
     - amd64
-  remote: ssh://webhost
 ssh:
   config: true
   port: 2022
